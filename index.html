@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AFLSC Consultant Certification — Exam Prep</title>
+<style>
+  :root{
+    --bg:#f4f6fb; --card:#ffffff; --card2:#f0f3fa; --ink:#1c2333; --muted:#5c6b86;
+    --brand:#2f6bff; --brand2:#7c5cff; --good:#1e9e5a; --warn:#c77800; --line:#e1e7f2;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+    background:linear-gradient(180deg,#eef2fb,#f4f6fb);color:var(--ink);line-height:1.55}
+  header{padding:38px 22px 26px;text-align:center;
+    background:radial-gradient(1200px 400px at 50% -10%,rgba(47,107,255,.18),transparent),
+    linear-gradient(120deg,#eaf0ff,#f4f6fb)}
+  header h1{margin:0;font-size:1.9rem;letter-spacing:.3px}
+  header p{margin:8px auto 0;max-width:720px;color:var(--muted)}
+  .wrap{max-width:1000px;margin:0 auto;padding:24px 18px 40px}
+  nav{position:sticky;top:0;z-index:5;background:rgba(244,246,251,.92);backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);padding:10px 12px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+  nav button{font-family:inherit;font-size:.82rem;color:var(--muted);cursor:pointer;padding:6px 13px;border-radius:20px;
+    border:1px solid var(--line);background:var(--card);transition:all .15s ease}
+  nav button:hover{color:var(--ink);border-color:var(--brand)}
+  nav button.active{color:#fff;background:linear-gradient(120deg,var(--brand),var(--brand2));border-color:transparent;
+    box-shadow:0 3px 12px rgba(47,107,255,.35)}
+  section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:18px 0;
+    box-shadow:0 4px 18px rgba(30,45,90,.06);display:none;animation:fade .25s ease}
+  section.active{display:block}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .pager{display:flex;justify-content:space-between;align-items:center;max-width:1000px;margin:0 auto;padding:4px 18px 60px}
+  .pager button{font-family:inherit;font-size:.85rem;color:var(--brand);cursor:pointer;padding:9px 16px;border-radius:10px;
+    border:1px solid var(--line);background:var(--card);transition:all .15s ease}
+  .pager button:hover:not(:disabled){border-color:var(--brand);background:#eef3ff}
+  .pager button:disabled{opacity:.35;cursor:default}
+  .pager .count{font-size:.78rem;color:var(--muted)}
+  h2{margin:0 0 14px;font-size:1.3rem;display:flex;align-items:center;gap:10px}
+  h2 .dot{width:10px;height:10px;border-radius:50%;background:linear-gradient(120deg,var(--brand),var(--brand2))}
+  h3{margin:18px 0 8px;font-size:1.02rem;color:#3a4a66}
+  table{width:100%;border-collapse:collapse;margin:6px 0;font-size:.92rem}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--muted);font-weight:600}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:6px}
+  .tile{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:14px}
+  .tile h4{margin:0 0 6px;font-size:.98rem;color:#243356}
+  .tile ul{margin:6px 0 0;padding-left:18px}
+  ul{margin:8px 0}
+  li{margin:4px 0}
+  .callout{border-left:4px solid var(--warn);background:rgba(255,181,71,.08);padding:12px 14px;border-radius:8px;margin:12px 0}
+  .callout.brand{border-color:var(--brand);background:rgba(79,140,255,.08)}
+  .callout.good{border-color:var(--good);background:rgba(46,204,113,.08)}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+  .stat{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:14px;text-align:center}
+  .stat b{display:block;font-size:1.4rem;color:var(--brand)}
+  .stat span{font-size:.78rem;color:var(--muted)}
+  a{color:var(--brand)}
+  .pill{display:inline-block;font-size:.72rem;padding:2px 9px;border-radius:20px;background:rgba(124,92,255,.18);
+    color:#b7a6ff;border:1px solid rgba(124,92,255,.35);margin-left:6px}
+  .check li{list-style:none;position:relative;padding-left:26px}
+  .check{padding-left:0}
+  .check li:before{content:"☐";position:absolute;left:0;color:var(--brand);font-size:1.05rem}
+  .weight{font-size:.72rem;color:var(--warn);font-weight:700}
+  footer{text-align:center;color:var(--muted);font-size:.8rem;padding:20px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.two{grid-template-columns:1fr}}
+  .tip{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0}
+  .tip b{color:var(--ink)}
+</style>
+</head>
+<body>
+<header>
+  <h1>🧬 Agentforce Life Sciences Cloud (AFLSC)</h1>
+  <p>One-stop exam-prep guide for the <b>Salesforce Certified Agentforce Life Sciences Consultant</b> exam (ALS-Con-201). Concise, focused, and built to get you certified.</p>
+</header>
+
+<nav id="tabs">
+  <button data-target="glance" class="active">Exam at a Glance</button>
+  <button data-target="what">What is AFLSC</button>
+  <button data-target="who">Who It's For</button>
+  <button data-target="domains">Exam Domains</button>
+  <button data-target="concepts">Key Concepts</button>
+  <button data-target="resources">Study Resources</button>
+  <button data-target="workshops">Workshops</button>
+  <button data-target="tips">Pass Tips</button>
+  <button data-target="checklist">Checklist</button>
+</nav>
+
+<div class="wrap">
+
+  <section id="glance" class="active">
+    <h2><span class="dot"></span>🎯 Exam at a Glance</h2>
+    <div class="stats">
+      <div class="stat"><b>60</b><span>scored questions (+5 unscored)</span></div>
+      <div class="stat"><b>105 min</b><span>duration</span></div>
+      <div class="stat"><b>62%</b><span>to pass — 37 of 60</span></div>
+      <div class="stat"><b>$200</b><span>fee (retake $100)</span></div>
+    </div>
+    <table>
+      <tr><th>Exam Name</th><td>Salesforce Certified Agentforce Life Sciences Consultant</td></tr>
+      <tr><th>Exam Code</th><td>ALS-Con-201</td></tr>
+      <tr><th>Format</th><td>Multiple choice · Proctored (online or test center) · No reference materials</td></tr>
+      <tr><th>Version</th><td>Aligned to Spring '26 release</td></tr>
+      <tr><th>Prerequisite</th><td><b>Salesforce Certified Platform Administrator</b> (required before registering)</td></tr>
+      <tr><th>Register</th><td><a href="http://trailheadacademy.salesforce.com/certificate/exam-agentforce-life-sciences-consultant---Als-Con-201">Trailhead Academy — ALS-Con-201</a></td></tr>
+    </table>
+  </section>
+
+  <section id="what">
+    <h2><span class="dot"></span>☁️ What is AFLSC?</h2>
+    <p><b>Agentforce Life Sciences Cloud</b> (a.k.a. <b>Life Sciences Cloud for Customer Engagement / LSC4CE</b>) is Salesforce's industry cloud for <b>Pharma, Biotech & MedTech</b>. It blends CRM + Agentforce AI + Data Cloud + life-sciences data models into one compliant platform for engaging <b>HCPs</b> (Healthcare Professionals) and <b>HCOs</b> (Healthcare Organizations).</p>
+    <div class="grid">
+      <div class="tile"><h4>HCP / HCO Management</h4>Account structures with affiliations, hierarchies & territories.</div>
+      <div class="tile"><h4>Agentforce AI</h4>Account summarization, KAM activity plans, pharma prompt templates.</div>
+      <div class="tile"><h4>Omnichannel Engagement</h4>Field visits, Twilio remote engagement, email, digital content.</div>
+      <div class="tile"><h4>Visit Management</h4>Plan, execute, track & report field rep visits.</div>
+      <div class="tile"><h4>Content Management</h4>Approved HTML5/PDF assets, governance, offline mobile access.</div>
+      <div class="tile"><h4>Compliance & Medical Ops</h4>Consent, sample limits, Medical Inquiry firewall, audit trails.</div>
+      <div class="tile"><h4>Data 360 / Data Cloud</h4>Unified 360° view across commercial, medical & market access.</div>
+      <div class="tile"><h4>Sample & Territory Mgmt</h4>Compliant sample allocations; territory alignment to teams/products.</div>
+    </div>
+  </section>
+
+  <section id="who">
+    <h2><span class="dot"></span>👤 Who Is This For?</h2>
+    <ul>
+      <li><b>1+ year</b> as a Salesforce Consultant / Architect / Developer / BA leading discovery & design</li>
+      <li><b>1+ year</b> in life sciences (Pharma/Biotech/MedTech) with regulatory & commercial/medical workflow knowledge</li>
+      <li><b>6+ months</b> hands-on with LSC for Customer Engagement, Data 360, and HCP/HCO models, Affiliations & the offline mobile app</li>
+    </ul>
+  </section>
+
+  <section id="domains">
+    <h2><span class="dot"></span>🔍 Exam Domains — What to Study</h2>
+    <p class="weight">Prioritize by weighting — read the official exam guide for exact percentages and hit higher-weighted domains hardest.</p>
+    <div class="two">
+      <div class="tile"><h4>1 · Industry & Data Model</h4><ul>
+        <li>Pharma commercial model; HCP/HCO engagement</li>
+        <li>FDA & compliance basics</li>
+        <li>Objects: Account (HCP/HCO), Affiliation, Territory, Product Catalog, Medical Inquiry</li>
+        <li>Account hierarchy & HCO→HCP affiliations</li>
+        <li>Pharma vs Biotech vs MedTech; Data 360 role</li>
+      </ul></div>
+      <div class="tile"><h4>2 · Account & Territory Mgmt</h4><ul>
+        <li>Configure HCP/HCO structures</li>
+        <li>Territory alignment to teams & products</li>
+        <li>Reciprocal affiliation roles</li>
+        <li>ARC (Account Relationship Console) graph</li>
+        <li>Activity Timeline rollup / 360° view</li>
+      </ul></div>
+      <div class="tile"><h4>3 · Engagement Planning & Execution</h4><ul>
+        <li>Engagement plans for field reps</li>
+        <li>Visit Management lifecycle</li>
+        <li>Remote Engagement via Twilio</li>
+        <li>KAM Activity Plans</li>
+        <li>Field email templates & governance</li>
+      </ul></div>
+      <div class="tile"><h4>4 · Content Mgmt & Compliance</h4><ul>
+        <li>Approved HTML5/PDF content & governance</li>
+        <li>Offline content on mobile app</li>
+        <li>Consent management (opt-in/out)</li>
+        <li>Sample limits & allocations</li>
+        <li>Medical Inquiry firewall; audit trails</li>
+      </ul></div>
+      <div class="tile"><h4>5 · Agentforce & AI Enablement</h4><ul>
+        <li>Prompt templates for Account Summarization</li>
+        <li>Agentforce agent setup for field reps</li>
+        <li>SAIL (Salesforce AI Layer) tools</li>
+        <li>AI-assisted KAM planning</li>
+        <li>Trust layer & guardrails for regulated AI</li>
+      </ul></div>
+      <div class="tile"><h4>6 · Implementation & Config</h4><ul>
+        <li>Discovery & design leadership</li>
+        <li>LSC org setup & admin</li>
+        <li>Mobile app (offline) config</li>
+        <li>OrgFarm setup best practices</li>
+        <li>Data Cloud integration; common pitfalls</li>
+      </ul></div>
+    </div>
+  </section>
+
+  <section id="concepts">
+    <h2><span class="dot"></span>🔧 Key Concepts You Must Nail</h2>
+    <div class="grid">
+      <div class="tile"><h4>HCP & HCO Object Model</h4><ul><li>HCP vs HCO distinction</li><li>How Account records are typed & linked via affiliations</li><li>Reciprocal affiliation roles → field visibility</li></ul></div>
+      <div class="tile"><h4>Territory Alignment</h4><ul><li>Differs from standard SF Territory Mgmt</li><li>Product hierarchies + SBC (Segment-Based Config) + DCR (Data Change Requests)</li></ul></div>
+      <div class="tile"><h4>Visit Management</h4><ul><li>Plan, check-in/out, notes, sample drops</li><li>Twilio remote engagement</li><li>Visit page-layout config</li></ul></div>
+      <div class="tile"><h4>Compliance</h4><ul><li>Sample allocation limits & compliant drops</li><li>Consent opt-in/out tracking</li><li>Medical Inquiry firewall (separate commercial vs medical)</li></ul></div>
+      <div class="tile"><h4>Content & Mobile</h4><ul><li>HTML5 & PDF content assets</li><li>Offline access (low-connectivity field use)</li><li>Mobile library governance</li></ul></div>
+      <div class="tile"><h4>Agentforce in LSC</h4><ul><li>Life-sciences-scoped prompt templates</li><li>Account Summarization agent</li><li>AI trust & compliance guardrails</li></ul></div>
+    </div>
+  </section>
+
+  <section id="resources">
+    <h2><span class="dot"></span>🎓 Study Resources</h2>
+    <h3>Tier 1 — Must complete</h3>
+    <ul>
+      <li><a href="https://trailhead.salesforce.com/content/learn/trails/prepare-for-your-salesforce-agentforce-life-sciences-consultant-exam">Official Certification Trail</a> — do this first</li>
+      <li><a href="https://trailhead.salesforce.com/users/khoran/trailmixes/life-sciences-cloud-fundamentals">LSC Fundamentals Trailmix</a></li>
+      <li><b>Exam Guide</b> — read carefully; section weightings tell you where to focus</li>
+      <li>Administer Agentforce Life Sciences (Help Docs) — deep-dive config reference</li>
+    </ul>
+    <h3>Tier 2 — Highly recommended</h3>
+    <ul>
+      <li>Partner Implementation Workshops <b>LSC001–LSC004</b> (~38 hands-on activities)</li>
+      <li><a href="https://drive.google.com/file/d/11lZKTVTCoZIE69yN7zbomcnU9F5JQfgT/view?usp=sharing">Cert Prep Office Hours recording</a></li>
+      <li><a href="https://notebooklm.google.com/notebook/01e8b5cf-4ea9-4635-b3f2-46a33d57e56b">NotebookLM AI practice-quiz generator</a></li>
+      <li><a href="https://trailhead.salesforce.com/credentials/agentforcelifesciences">Trailhead credential page</a> (latest links)</li>
+    </ul>
+    <h3>Hands-on org access</h3>
+    <div class="callout good">
+      <a href="https://orgfarm.salesforce.com/signup">OrgFarm Learning Org Sign-up</a> · Event Code <b>GUB2LI29</b>. Extend expiry by 1 year via an Agentforce request with your OrgID at <a href="https://partners.salesforce.com/">partners.salesforce.com</a>.
+    </div>
+    <h3>Partner enablement <span class="pill">do not share with customers</span></h3>
+    <ul>
+      <li><a href="https://sfdc.co/lsworkbook">Hands-On Exercises Workbook</a> (8–10 hrs) · <a href="https://sfdc.co/lscontent">Content Files</a></li>
+      <li>Partner Training Videos: <a href="https://share.vidyard.com/watch/ZNPeeViiJjKNfkH6BWzVW4">Day 1</a> · <a href="https://share.vidyard.com/watch/hL8rxXgp8Zix3eS6J6PCgo">Day 2</a> (6 hrs total)</li>
+      <li><a href="https://docs.google.com/presentation/d/1-nCPS40JdUKk-72nea2nHy_Q1nR17mcICiAjWojplX0/edit">Learning Journey deck</a></li>
+    </ul>
+  </section>
+
+  <section id="workshops">
+    <h2><span class="dot"></span>🏫 Trailhead Academy Workshops (do in order)</h2>
+    <div class="callout"><b>Internal staff note:</b> Workshops show WAITLIST ONLY for employees. Seats open <b>~2 weeks before</b> the session — check back and grab a seat fast.</div>
+    <table>
+      <tr><th>Workshop</th><th>Focus</th><th>Materials</th></tr>
+      <tr><td><a href="https://trailheadacademy.salesforce.com/classes/lsc001-set-up-account-and-territories-in-lsc-for-customer-engagement---lsc001">LSC001</a><br>Accounts & Territories</td><td>HCP/HCO structures, territory alignment</td><td><a href="https://docs.google.com/document/d/1O5wFHAXzI3KDmYTEHd9i-Meky9isUScNpqXpvyK3gyE/edit">Exercise</a> · <a href="https://docs.google.com/presentation/d/1pbNigse6lRKjbazLeaXkNevbkbWRDRCqe69xSC2wsBU/edit">Slides</a> · <a href="https://drive.google.com/file/d/1rIsAqxw8TXsCCgyX82ArXLo7FHnYQfDe/view">Recording</a></td></tr>
+      <tr><td><a href="https://trailheadacademy.salesforce.com/classes/lsc002-engagement-planning-and-execution-in-life-sciences-for-customer-engagement---lsc002">LSC002</a><br>Engagement Planning<br><small>(needs LSC001)</small></td><td>Engagement strategy, planning & execution</td><td><a href="https://docs.google.com/document/d/1IngQ24Bv297W_HDa9Q3uf2fwk5gmAG-jp9kgdxfZU-w/edit">Exercise</a> · <a href="https://docs.google.com/presentation/d/1_sfF73IXKDXHVJkcCk-wU2yvoyYktbMqN-IvO3khQPM/edit">Slides</a> · <a href="https://drive.google.com/file/d/1mkHYUEEhP-4d630sLER07KvejIw-uZOH/view">Recording</a></td></tr>
+      <tr><td><a href="https://trailheadacademy.salesforce.com/classes/lsc003-set-up-visit-management-in-life-sciences-cloud---lsc003">LSC003</a><br>Visit Management<br><small>(needs LSC001–002)</small></td><td>Visit config, field rep setup, Remote Engagement</td><td><a href="https://docs.google.com/document/d/1FFt0PXtQKk0nzcpWYEHmSyc4w7ennSvFi21TQlNyJOw/edit">Exercise</a> · <a href="https://docs.google.com/presentation/d/10yyR439IRDsauNYHeihBNw4Lg3jKwx23ZccDg7VaJnY/edit">Slides</a> · <a href="https://drive.google.com/file/d/1lffJJA0NkvPN7CaD-FTCkTEx70ViovFD/view">Recording</a></td></tr>
+      <tr><td><a href="https://trailheadacademy.salesforce.com/classes/lsc004-configure-content-management-in-lsc-for-customer-engagement---lsc004">LSC004</a><br>Content Mgmt <span class="pill">newest</span></td><td>Approved content, distribution, offline mobile library</td><td><a href="https://docs.google.com/document/d/10NVOhYVvZpr8bSkoSrnFvigkNf1837XWPwyDWJB6xbs/edit">Exercise</a> · <a href="https://docs.google.com/presentation/d/1RyLMB8SySZWT0vIulpdRnuFK5rWFSHk4kd7RnIpYxFw/edit">Slides</a> · <a href="https://drive.google.com/file/d/1t75Lhy7Aw2UhjNOKhZnIVwh4HZWSwCnw/view">Recording</a></td></tr>
+    </table>
+  </section>
+
+  <section id="tips">
+    <h2><span class="dot"></span>💡 Tips From People Who Passed</h2>
+    <div class="tip"><b>1. Read the wording carefully.</b> Questions are scenario-based; the right answer often hinges on a single key word. Don't rush.</div>
+    <div class="tip"><b>2. Workshops are a game-changer.</b> The 2×3hr partner series (~38 hands-on activities) is rated the single most impactful resource.</div>
+    <div class="tip"><b>3. Do the hands-on work first.</b> Passive reading isn't enough — configure a real LSC OrgFarm org. The exam tests practice, not theory.</div>
+    <div class="tip"><b>4. Combine Trailmix + Cert Trail.</b> They cover different angles of the same topics.</div>
+    <div class="tip"><b>5. Use the NotebookLM quiz.</b> Surfaces knowledge gaps before exam day.</div>
+    <div class="tip"><b>6. Know your domain weightings.</b> Allocate time to higher-weighted domains and your weak spots.</div>
+    <div class="tip"><b>7. Industry knowledge matters as much as platform.</b> Understand pharma rep→HCP engagement, compliance context, and FDA regulation.</div>
+  </section>
+
+  <section id="checklist">
+    <h2><span class="dot"></span>✅ Exam-Day Checklist</h2>
+    <ul class="check">
+      <li>Completed the official Certification Trail</li>
+      <li>Reviewed the Exam Guide + noted topic weightings</li>
+      <li>Completed LSC001, LSC002, LSC003 (LSC004 if available)</li>
+      <li>Completed the LSC Fundamentals Trailmix</li>
+      <li>Practiced with the NotebookLM quiz generator</li>
+      <li>Watched the Office Hours recording for tips</li>
+      <li>Hands-on config practice in an LSC OrgFarm org</li>
+      <li>Understand HCP/HCO model, Affiliations, Territory Management</li>
+      <li>Understand Visit Management, Content Management, Consent/Compliance</li>
+      <li>Understand Agentforce setup (prompt templates, SAIL tools)</li>
+      <li>Know Spring '26 release features relevant to AFLSC</li>
+      <li>Registered via Trailhead Academy with Platform Admin prereq verified</li>
+    </ul>
+  </section>
+
+</div>
+
+<div class="pager">
+  <button id="prevBtn">← Previous</button>
+  <span class="count" id="pageCount"></span>
+  <button id="nextBtn">Next →</button>
+</div>
+
+<footer>
+  Aligned to Spring '26 release · Sources: internal Slack canvas, Trailhead, Salesforce Help · For personal exam-prep use.
+</footer>
+
+<script>
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('#tabs button'));
+  var pages = tabs.map(function(t){ return document.getElementById(t.dataset.target); });
+  var prevBtn = document.getElementById('prevBtn');
+  var nextBtn = document.getElementById('nextBtn');
+  var pageCount = document.getElementById('pageCount');
+  var current = 0;
+
+  function show(i){
+    current = i;
+    tabs.forEach(function(t,idx){ t.classList.toggle('active', idx===i); });
+    pages.forEach(function(p,idx){ p.classList.toggle('active', idx===i); });
+    prevBtn.disabled = (i===0);
+    nextBtn.disabled = (i===tabs.length-1);
+    pageCount.textContent = tabs[i].textContent + '  ·  ' + (i+1) + ' / ' + tabs.length;
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+
+  tabs.forEach(function(t,i){ t.addEventListener('click', function(){ show(i); }); });
+  prevBtn.addEventListener('click', function(){ if(current>0) show(current-1); });
+  nextBtn.addEventListener('click', function(){ if(current<tabs.length-1) show(current+1); });
+
+  show(0);
+</script>
+</body>
+</html>
